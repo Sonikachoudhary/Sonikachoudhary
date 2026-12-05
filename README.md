@@ -58,6 +58,16 @@ The project focuses on an interactive investigator dashboard that helps visualiz
 
 `Criminals` • `Cases` • `Locations` • `Vehicles` • `Other Entities`
 
+### 📚 Student Task Planner
+
+A simple, aesthetic task planner for students, built with HTML, CSS, and JavaScript.
+
+- Add tasks, mark them complete, and delete them
+- Add a subject or due date (both optional)
+- Tasks are saved in the browser
+
+🔗 [Live Demo](https://sonikachoudhary.github.io/Student-Task-Planner/) · [View Source Code](https://github.com/Sonikachoudhary/Student-Task-Planner)
+
 ### ⚙️ Tech Stack
 
 `React` • `JavaScript` • `CSS` • `React Force Graph`
